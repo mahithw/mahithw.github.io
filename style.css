@@ -124,7 +124,7 @@ section.wrap{padding-block:clamp(50px,5.2vw,100px)}
 .page-title.short{padding-block:clamp(30px,5vw,90px) 40px}
 .skills .jobs li,.skills .note{border-color:#333}
 .skills .jobs div p{color:#aaa}
-@media(max-width:800px){.dock{gap:3px;padding:6px}.dock a{width:34px;height:34px}.dock a img{max-width:20px}}
+@media(max-width:800px){.dock{gap:3px;padding:6px}.dock a{width:34px;height:34px}.dock a img:not(.avatar){max-width:20px}}
 .cad-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;align-items:start}
 .cad-pair img,.cad-pair video{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border:1px solid #ddd;border-radius:28px}
 .cad-pair video{object-fit:cover}
@@ -136,7 +136,7 @@ section.wrap{padding-block:clamp(50px,5.2vw,100px)}
 @media(max-width:800px){.cad-pair{grid-template-columns:minmax(0,1fr)}}
 
 /* one ring for every menu button: current page, hover, focus */
-.dock>a[aria-current],.dock>a:hover,.dock>a:focus-visible{outline:2px solid #d4d4d4;outline-offset:2px}
+.dock>a[aria-current],.dock>a:focus-visible{outline:2px solid #d4d4d4;outline-offset:2px}
 /* swatch deck */
 .stage{--tone:#fff;background:var(--tone);padding-bottom:50px}
 .stage.open{color:#fff}
@@ -178,3 +178,5 @@ body.picking .dock{position:fixed;left:50%;translate:-50% 0;bottom:24px;margin:0
 body.offclock:has(.stage.open) .topbar{display:none}
 .offclock .dock{position:sticky;bottom:20px;margin:-90px auto 20px}
 @media(max-width:800px){.cover-screen{grid-template-columns:minmax(0,1fr);gap:20px;align-content:center;padding-top:60px}.cover-screen img{max-height:45svh}.more-below{display:none}}
+@media(hover:hover){.dock>a:hover{outline:2px solid #d4d4d4;outline-offset:2px}}
+@media(max-width:800px){.hero .hero-arrow{display:none}}
