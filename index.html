@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahith Wuppandla | Software & Embedded Engineer</title>
+<meta name="description" content="Portfolio of Mahith Wuppandla, Computer Science student at Arizona State University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=IBM+Plex+Mono&family=Inter:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="style.css?v=12">
+</head>
+<body class="home">
+<header class="hero">
+  <div class="topbar"><a href="index.html">@ Mahith Wuppandla</a><p>Computer Science student at Arizona State University, building embedded systems, networks and software that hold up outside the lab.</p></div>
+  <img class="hero-photo" src="assets/photos/hero.jpg" alt="Mahith Wuppandla">
+  <img class="hero-arrow" src="assets/icons/hero-arrow.svg" alt="" width="141" height="141">
+  <h1 class="marquee" aria-label="Software and Embedded Engineer"><span aria-hidden="true">Software &amp; Embedded Engineer ·&nbsp;</span><span aria-hidden="true">Software &amp; Embedded Engineer ·&nbsp;</span></h1>
+  <nav id="dock" class="dock" aria-label="Main"></nav>
+</header>
+<main>
+<section class="wrap intro">
+  <p class="lead">I like making hardware and software work together, from Raspberry Pi devices in the field to distributed networks and computer vision. I’m always learning and testing new ideas.</p>
+  <div><dl class="edu">
+    <dt>Arizona State University</dt>
+    <dd><b>M.S. Computer Science</b><span>Expected Fall 2028</span></dd>
+    <dd><b>B.S. Computer Science</b><span>Spring 2026</span></dd>
+    <dd><b>Certificate</b><span>International Studies</span></dd>
+  </dl>
+  <a class="more" href="#experience">More about me <img src="assets/icons/about-arrow.svg" alt="" width="48" height="48"></a></div>
+</section>
+<section class="wrap" id="experience">
+  <h2>Experience</h2>
+  <ol class="jobs">
+  <li><p class="when">Aug – Dec 2026</p><div><h3>Software Developer Intern</h3><p class="where">qBotica · Remote</p><ul class="points"><li>Built applications with large language models, retrieval and multi-agent workflows, and measured whether their answers were correct and grounded.</li><li>Built the evaluation harness for a contract chatbot, scoring retrieval and answer generation separately across 510 contracts.</li><li>Designed the orchestration engine for a six-agent insurance claims pipeline that leaves the final decision to a person.</li><li>Tested the loop that feeds validation errors back to an AI agent so it can fix the workflows it generates.</li></ul><p class="tags">Python · FastAPI · RAG · Next.js</p></div></li>
+  <li><p class="when">May – Aug 2026</p><div><h3>AI Intern</h3><p class="where">qBotica · Phoenix, AZ</p><ul class="points"><li>Built a computer vision pipeline that classifies product defects from production-line images, with 92% accuracy on 5,000+ held-out images.</li><li>Developed FastAPI endpoints that serve model results to internal dashboards.</li><li>Cut average response time from 800 ms to under 200 ms with request batching and caching.</li></ul><p class="tags">Python · PyTorch · FastAPI</p></div></li>
+  <li><p class="when">June 2024 – Present</p><div><h3>Research Assistant, Blockchain Lab</h3><p class="where">W. P. Carey School of Business, ASU</p><ul class="points"><li>Deployed and validated 20+ Raspberry Pi edge devices across 4+ client environments.</li><li>Cut setup time per device from 45 minutes to under 5 with standard bring-up steps and automated MQTT configuration.</li><li>Ran validation cycles of 3+ months across 8+ settings, catching firmware failures that short tests missed.</li><li>Traced faults across firmware, MQTT/LoRa and sensors, and wrote root-cause notes the lab now uses for onboarding.</li></ul><p class="tags">Raspberry Pi · MQTT · LoRa · Linux</p></div></li>
+  <li><p class="when">Aug 2023 – Dec 2024</p><div><h3>EPICS Team Lead</h3><p class="where">Big 5 Animal Preservation, ASU</p><ul class="points"><li>Led a field-deployable monitoring system on Raspberry Pi Pico with 4 sensors.</li><li>Field-tested LoRaWAN links over 800 m+.</li><li>Directed 3 hardware revisions to fix sensor and signal problems, with custom 3D-printed enclosures and mounts.</li><li>Kept test logs and failure notes so the next team could pick the project up.</li></ul><p class="tags">Raspberry Pi Pico · LoRaWAN · CAD · 3D printing</p></div></li>
+  <li><p class="when">Aug 2023 – Present</p><div><h3>Vice President, previously Treasurer</h3><p class="where">Telugu Students Association, ASU</p><ul class="points"><li>Managed the organization’s budget and financial records as Treasurer.</li><li>Now oversee event coordination, vendor payments and officer collaboration.</li></ul><p class="tags">Leadership · Budgeting · Events</p></div></li>
+  </ol>
+  <p class="note">Also: helped with a small tailsitter UAV project in Dr. Anthony Waas’s research lab, from my time in aerospace engineering.</p>
+</section>
+<section class="wrap" id="works">
+  <div class="head"><h2>Selected Work</h2><p>A SELECTION OF PROJECTS ACROSS NETWORKS, SOFTWARE, DATA AND EMBEDDED SYSTEMS.</p></div>
+  <div class="grid"><article class="card">
+  <img class="cover" src="assets/covers/myshort.svg" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">MyShort.tech Capstone</h3>
+  <p class="tech">React · Vite · FastAPI · SQLAlchemy · OpenAI · Vapi</p>
+  <p>Built by a team of three: one account for a small business or creator to sell products, share trackable links, publish a bio and blog, and let an AI agent answer the phone.</p>
+</article><article class="card">
+  <img class="cover" src="assets/covers/claims.svg" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">Insurance Claims Assistant</h3>
+  <p class="tech">Python · FastAPI · multi-agent</p>
+  <p>I designed and built the engine that runs a six-agent claims pipeline: agents work in parallel, failures stay isolated, and a human adjuster makes the final call.</p>
+  <p><a class="repo" href="https://github.com/mahithw/Insurance-Claims-Multi-Agent" target="_blank" rel="noopener">View on GitHub ↗</a></p>
+</article><article class="card">
+  <img class="cover" src="assets/covers/dht.svg" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">P2P Distributed Hash Table</h3>
+  <p class="tech">Python · UDP sockets · Linux</p>
+  <p>Ring network spreading 45,000+ NOAA storm records across 8 peers, with a custom protocol, node join and leave, and automatic leader re-election.</p>
+</article><article class="card">
+  <img class="cover" src="assets/covers/chain.svg?v=2" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">Blockchain Chain of Custody</h3>
+  <p class="tech">Python · AES · SHA-256</p>
+  <p>A five-person team project for computer forensics: a command-line evidence log that encrypts case IDs and detects tampering.</p>
+</article></div>
+  <a class="explore" href="projects.html">Explore more</a>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="main.js?v=12"></script>
+</body>
+</html>

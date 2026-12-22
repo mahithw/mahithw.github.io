@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Mahith Wuppandla</title>
+<meta name="description" content="Projects by Mahith Wuppandla.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=IBM+Plex+Mono&family=Inter:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="style.css?v=12">
+</head>
+<body class="projects">
+<div class="topbar"><a href="index.html">@ Mahith Wuppandla</a><p>Computer Science student at Arizona State University, building embedded systems, networks and software that hold up outside the lab.</p></div>
+<main class="wrap">
+  <h1 class="page-title">welcome to the projects I’ve built, broken and fixed</h1>
+  <div class="grid"><article class="card">
+  <img class="cover" src="assets/covers/myshort.svg" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">MyShort.tech Capstone</h3>
+  <p class="tech">React · Vite · FastAPI · SQLAlchemy · OpenAI · Vapi</p>
+  <p>Built by a team of three: one account for a small business or creator to sell products, share trackable links, publish a bio and blog, and let an AI agent answer the phone.</p>
+</article><article class="card">
+  <img class="cover" src="assets/covers/claims.svg" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">Insurance Claims Assistant</h3>
+  <p class="tech">Python · FastAPI · multi-agent</p>
+  <p>I designed and built the engine that runs a six-agent claims pipeline: agents work in parallel, failures stay isolated, and a human adjuster makes the final call.</p>
+  <p><a class="repo" href="https://github.com/mahithw/Insurance-Claims-Multi-Agent" target="_blank" rel="noopener">View on GitHub ↗</a></p>
+</article><article class="card">
+  <img class="cover" src="assets/covers/rag.svg" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">Legal Contract RAG Evaluation</h3>
+  <p class="tech">RAG · Qdrant · BM25</p>
+  <p>For a team chatbot over 510 contracts, I built the evaluation harness. Retrieval reached Recall@5 of 0.935, and the harness showed answer generation still fell short.</p>
+</article><article class="card">
+  <img class="cover" src="assets/covers/dht.svg" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">P2P Distributed Hash Table</h3>
+  <p class="tech">Python · UDP sockets · Linux</p>
+  <p>Ring network spreading 45,000+ NOAA storm records across 8 peers, with a custom protocol, node join and leave, and automatic leader re-election.</p>
+</article><article class="card">
+  <img class="cover" src="assets/covers/chain.svg?v=2" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">Blockchain Chain of Custody</h3>
+  <p class="tech">Python · AES · SHA-256</p>
+  <p>A five-person team project for computer forensics: a command-line evidence log that encrypts case IDs and detects tampering.</p>
+</article><article class="card">
+  <img class="cover" src="assets/covers/discussion.svg" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">Student Discussion Platform</h3>
+  <p class="tech">Java · JavaFX · MySQL · GitHub Actions</p>
+  <p>Role-based access for 3 user roles, backed by 25+ automated tests that run on every commit.</p>
+</article><article class="card">
+  <img class="cover" src="assets/covers/monitor.svg" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">Wildlife Monitoring System</h3>
+  <p class="tech">Raspberry Pi Pico · LoRaWAN · 3D printing</p>
+  <p>Led an EPICS team building a field-deployable monitor with 4 sensors and LoRaWAN links tested over 800 m+.</p>
+</article><article class="card">
+  <img class="cover" src="assets/covers/games.svg" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">Video Game Sales Analysis</h3>
+  <p class="tech">R · ggplot2 · plotly</p>
+  <p>18,000+ sales records and 14 visualizations. Critic scores explained only 3.9% of the variance in sales.</p>
+</article><article class="card">
+  <img class="cover" src="assets/covers/sir.svg" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">Epidemic Modeling</h3>
+  <p class="tech">MATLAB · Runge–Kutta</p>
+  <p>Group project for MAE 384, simulating how influenza, COVID-19 and measles spread using a 4th-order Runge–Kutta solver.</p>
+</article><article class="card">
+  <img class="cover" src="assets/covers/maze.svg" alt="" width="807" height="470">
+  <h3><img src="assets/icons/project-arrow.svg" alt="" width="48" height="48">Autonomous Maze Solver</h3>
+  <p class="tech">Python · ROS · MATLAB</p>
+  <p>Navigation software combining localization, obstacle detection and path planning on a sensor-driven robot.</p>
+</article></div>
+</main>
+<nav id="dock" class="dock" aria-label="Main"></nav>
+<div id="site-footer"></div>
+<script src="main.js?v=12"></script>
+</body>
+</html>
